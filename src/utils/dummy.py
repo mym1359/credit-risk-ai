@@ -1657,3 +1657,4 @@
 # 📝 Add TODO for input validation — 2026-11-28T15:43:53.360710
 # 🧾 Add comment for .env.example usage — 2026-11-28T18:12:58.069978
 # 📦 Update requirements for future modules — 2026-11-28T21:17:48.961015
+# 🐳 Add comment for Docker healthcheck — 2026-11-28T22:39:40.137943
