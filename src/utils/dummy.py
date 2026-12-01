@@ -1665,3 +1665,4 @@
 # 🔧 Refactor variable naming for clarity — 2026-11-30T19:35:27.169568
 # 🧾 Add comment for .env.example usage — 2026-11-30T23:21:59.514282
 # 📦 Update requirements for future modules — 2026-12-01T04:11:11.867368
+# 📦 Move helper functions to utils module — 2026-12-01T07:28:40.746883
