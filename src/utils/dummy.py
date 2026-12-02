@@ -1669,3 +1669,4 @@
 # 🧰 Add helper stub for Streamlit form — 2026-12-02T03:15:46.524546
 # 🔐 Add note for JWT expiration handling — 2026-12-02T07:56:31.285054
 # 🐳 Add comment for Docker healthcheck — 2026-12-02T11:58:12.538992
+# 📦 Move helper functions to utils module — 2026-12-02T14:16:19.908372
