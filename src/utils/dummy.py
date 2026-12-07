@@ -1687,3 +1687,4 @@
 # ✅ Add placeholder test for edge case — 2026-12-06T21:28:34.423984
 # 🚧 Work in progress on dashboard layout — 2026-12-06T23:02:55.891124
 # 📚 Update README with usage example — 2026-12-07T20:00:01.339074
+# 📦 Move helper functions to utils module — 2026-12-07T23:47:53.509703
