@@ -1693,3 +1693,4 @@
 # 🧪 Prepare test case for invalid token — 2026-12-08T18:54:01.951784
 # 🔐 Add note for JWT expiration handling — 2026-12-08T21:55:41.119545
 # 📚 Update README with usage example — 2026-12-09T00:17:39.228133
+# 🔐 Add note for JWT expiration handling — 2026-12-09T02:14:54.487937
