@@ -1698,3 +1698,4 @@
 # 🧪 Prepare test case for invalid token — 2026-12-10T00:51:52.693047
 # ✅ Add placeholder test for edge case — 2026-12-10T04:32:47.556301
 # 🔧 Refactor variable naming for clarity — 2026-12-10T06:31:20.584860
+# 📦 Move helper functions to utils module — 2026-12-10T23:16:04.147562
