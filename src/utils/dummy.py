@@ -1701,3 +1701,4 @@
 # 📦 Move helper functions to utils module — 2026-12-10T23:16:04.147562
 # 🗂️ Organize folders for CI/CD clarity — 2026-12-11T03:22:08.011712
 # 🧪 Prepare test case for invalid token — 2026-12-11T06:46:32.362537
+# 🔐 Add note for JWT expiration handling — 2026-12-11T08:18:19.765064
