@@ -1705,3 +1705,4 @@
 # 🧾 Add comment for .env.example usage — 2026-12-11T23:47:55.232632
 # 🔧 Refactor variable naming for clarity — 2026-12-12T03:19:28.484258
 # 🧪 Prepare test case for invalid token — 2026-12-12T06:44:30.459111
+# 📦 Move helper functions to utils module — 2026-12-12T08:33:22.764073
