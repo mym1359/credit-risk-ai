@@ -1709,3 +1709,4 @@
 # 🗂️ Organize folders for CI/CD clarity — 2026-12-12T22:32:58.895171
 # ⚙️ Tweak GitHub Actions trigger time — 2026-12-13T01:58:52.644962
 # 🐳 Add comment for Docker healthcheck — 2026-12-13T05:21:25.377292
+# 🧾 Add comment for .env.example usage — 2026-12-13T06:42:24.153170
