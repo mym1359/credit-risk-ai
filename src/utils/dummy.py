@@ -1715,3 +1715,4 @@
 # ⚙️ Tweak GitHub Actions trigger time — 2026-12-14T04:34:07.545852
 # 🐳 Add comment for Docker healthcheck — 2026-12-14T06:53:58.483246
 # 🧠 Add note for future ML model tuning — 2026-12-15T02:22:59.400274
+# 🗂️ Organize folders for CI/CD clarity — 2026-12-15T07:36:52.308266
