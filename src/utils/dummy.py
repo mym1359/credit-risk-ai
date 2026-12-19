@@ -1736,3 +1736,4 @@
 # 🔐 Add note for JWT expiration handling — 2026-12-18T20:55:02.967639
 # 📦 Move helper functions to utils module — 2026-12-19T12:37:20.094481
 # 🐳 Add comment for Docker healthcheck — 2026-12-19T15:27:19.014357
+# 📚 Update README with usage example — 2026-12-19T17:52:53.178336
