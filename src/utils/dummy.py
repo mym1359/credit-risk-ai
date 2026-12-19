@@ -1734,3 +1734,4 @@
 # 🧰 Add helper stub for Streamlit form — 2026-12-18T16:12:40.306990
 # 🔐 Add note for JWT expiration handling — 2026-12-18T18:21:48.427888
 # 🔐 Add note for JWT expiration handling — 2026-12-18T20:55:02.967639
+# 📦 Move helper functions to utils module — 2026-12-19T12:37:20.094481
