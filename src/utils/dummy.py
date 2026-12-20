@@ -1739,3 +1739,4 @@
 # 📚 Update README with usage example — 2026-12-19T17:52:53.178336
 # 📦 Move helper functions to utils module — 2026-12-19T20:00:29.885539
 # 📦 Update requirements for future modules — 2026-12-20T12:43:23.916049
+# 🧾 Add comment for .env.example usage — 2026-12-20T15:40:37.811189
