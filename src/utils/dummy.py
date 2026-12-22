@@ -1746,3 +1746,4 @@
 # 🧾 Add comment for .env.example usage — 2026-12-21T19:47:42.626176
 # 🔐 Add note for JWT expiration handling — 2026-12-21T21:50:16.815979
 # 📚 Update README with usage example — 2026-12-21T23:25:37.837890
+# 🧰 Add helper stub for Streamlit form — 2026-12-22T14:27:06.349865
