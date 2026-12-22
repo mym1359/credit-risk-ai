@@ -1748,3 +1748,4 @@
 # 📚 Update README with usage example — 2026-12-21T23:25:37.837890
 # 🧰 Add helper stub for Streamlit form — 2026-12-22T14:27:06.349865
 # 🔐 Add note for JWT expiration handling — 2026-12-22T17:31:17.837109
+# 📚 Update README with usage example — 2026-12-22T21:47:50.781625
