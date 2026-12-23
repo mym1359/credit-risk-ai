@@ -1750,3 +1750,4 @@
 # 🔐 Add note for JWT expiration handling — 2026-12-22T17:31:17.837109
 # 📚 Update README with usage example — 2026-12-22T21:47:50.781625
 # 📚 Update README with usage example — 2026-12-23T14:09:50.334980
+# 📚 Update README with usage example — 2026-12-23T17:13:40.064607
