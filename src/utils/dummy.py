@@ -1756,3 +1756,4 @@
 # 🧠 Add note for future ML model tuning — 2026-12-24T14:11:43.088326
 # 🚧 Work in progress on dashboard layout — 2026-12-24T17:14:28.816490
 # 🔐 Add note for JWT expiration handling — 2026-12-24T19:39:22.508927
+# 🧰 Add helper stub for Streamlit form — 2026-12-24T21:48:21.219275
