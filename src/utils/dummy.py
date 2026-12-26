@@ -1763,3 +1763,4 @@
 # ✅ Add placeholder test for edge case — 2026-12-25T21:47:50.294042
 # 📦 Update requirements for future modules — 2026-12-26T13:33:31.852749
 # 🐳 Add comment for Docker healthcheck — 2026-12-26T16:18:40.723510
+# 📚 Update README with usage example — 2026-12-26T18:20:36.563902
