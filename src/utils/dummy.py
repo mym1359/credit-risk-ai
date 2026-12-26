@@ -1764,3 +1764,4 @@
 # 📦 Update requirements for future modules — 2026-12-26T13:33:31.852749
 # 🐳 Add comment for Docker healthcheck — 2026-12-26T16:18:40.723510
 # 📚 Update README with usage example — 2026-12-26T18:20:36.563902
+# 🔐 Add note for JWT expiration handling — 2026-12-26T20:37:43.751571
