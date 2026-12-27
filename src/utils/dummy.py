@@ -1767,3 +1767,4 @@
 # 🔐 Add note for JWT expiration handling — 2026-12-26T20:37:43.751571
 # 🧪 Prepare test case for invalid token — 2026-12-27T13:47:09.474010
 # 📚 Update README with usage example — 2026-12-27T16:57:01.558695
+# 📝 Add TODO for input validation — 2026-12-27T18:34:46.065000
