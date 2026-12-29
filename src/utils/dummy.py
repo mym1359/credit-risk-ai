@@ -1772,3 +1772,4 @@
 # 📝 Add TODO for input validation — 2026-12-28T17:03:42.606315
 # 🧪 Prepare test case for invalid token — 2026-12-28T20:47:50.037370
 # 🧰 Add helper stub for Streamlit form — 2026-12-28T23:30:12.088092
+# 🗂️ Organize folders for CI/CD clarity — 2026-12-29T00:50:37.813684
