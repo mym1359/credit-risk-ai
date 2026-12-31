@@ -1782,3 +1782,4 @@
 # 🧰 Add helper stub for Streamlit form — 2026-12-30T20:25:58.228928
 # 📝 Add TODO for input validation — 2026-12-30T22:39:18.355849
 # ✅ Add placeholder test for edge case — 2026-12-31T14:47:06.226377
+# 📦 Move helper functions to utils module — 2026-12-31T17:52:08.087919
