@@ -1786,3 +1786,4 @@
 # 🧠 Add note for future ML model tuning — 2026-12-31T20:40:41.413852
 # 🔧 Refactor variable naming for clarity — 2026-12-31T22:27:21.299384
 # 📦 Move helper functions to utils module — 2027-01-01T15:13:13.150973
+# 📝 Add TODO for input validation — 2027-01-01T18:09:41.747314
