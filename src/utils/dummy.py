@@ -1788,3 +1788,4 @@
 # 📦 Move helper functions to utils module — 2027-01-01T15:13:13.150973
 # 📝 Add TODO for input validation — 2027-01-01T18:09:41.747314
 # 🧰 Add helper stub for Streamlit form — 2027-01-01T20:59:41.260493
+# 🔐 Add note for JWT expiration handling — 2027-01-01T22:30:58.639130
